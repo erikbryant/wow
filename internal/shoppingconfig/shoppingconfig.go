@@ -108,6 +108,9 @@ func New(wi *wowitem.Persistence) *UserConfig {
 			74:   {}, // Albino Snake
 			52:   {}, // Ancona Chicken
 			75:   {}, // Black Kingsnake
+			3013: {}, // Bloodlouse Larva
+			2086: {}, // Blazehound
+			1753: {}, // Bleakwater Jelly
 			145:  {}, // Blue Dragonhawk Hatchling
 			1152: {}, // Chrominius
 			2909: {}, // Cloudfeather Fledgling
@@ -145,6 +148,7 @@ func New(wi *wowitem.Persistence) *UserConfig {
 			1959: {}, // Winter Rageling
 			140:  {}, // Yellow Moth
 			1180: {}, // Zandalari Kneebiter
+			1213: {}, // Zandalari Toenibbler
 		},
 	}
 
