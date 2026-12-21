@@ -22,6 +22,7 @@ var (
 		2016:  {}, // Various fish held in offhand
 		2019:  {}, // Various fish held in offhand
 		70465: {}, // Junker's Big Ol' Bag
+		70468: {}, // Sin'dorei Gilded Hardhat
 		78217: {}, // Elegant Artisan's Fishing Hat
 
 		// NOT part of an appearance set (so less interesting)
