@@ -26,11 +26,11 @@ func New(wi *wowitem.Persistence) *UserConfig {
 
 	userConfig := UserConfig{
 		AppearancePriceMax:       common.Coppers(50, 0, 0),
-		AppearancePriceInSetMax:  common.Coppers(800, 0, 0),
+		AppearancePriceInSetMax:  common.Coppers(1000, 0, 0),
 		ArbitrageProfitMin:       common.Coppers(0, 50, 0),
-		BattlePetPriceResellMax:  common.Coppers(200, 0, 0),
-		BattlePetPriceUnownedMax: common.Coppers(500, 0, 0),
-		BattlePetPriceUpsellMax:  common.Coppers(100, 0, 0),
+		BattlePetPriceResellMax:  common.Coppers(100, 0, 0),
+		BattlePetPriceUnownedMax: common.Coppers(100, 0, 0),
+		BattlePetPriceUpsellMax:  common.Coppers(1, 0, 0),
 		ProfitToDisplayMin:       common.Coppers(30, 0, 0),
 		RecipePriceMax:           common.Coppers(19, 0, 0),
 		ToyPriceMax:              common.Coppers(400, 0, 0),
@@ -115,6 +115,7 @@ func New(wi *wowitem.Persistence) *UserConfig {
 			1152: {}, // Chrominius
 			2909: {}, // Cloudfeather Fledgling
 			2091: {}, // Corrupted Blood
+			1752: {}, // Crispin
 			1153: {}, // Death Talon Whelpguard
 			1720: {}, // Emmigosa
 			2090: {}, // Faceless Mindlasher
